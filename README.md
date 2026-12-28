@@ -40,4 +40,3 @@ python optimize.py
 - Jacob et al., Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference (2018)
 - ONNX Runtime quantization documentation: https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html
 - torchvision pretrained MobileNetV2 weights; CIFAR-10 (Krizhevsky, 2009)
-- Code written with AI assistance (Claude).
